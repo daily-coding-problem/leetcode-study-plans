@@ -1,8 +1,8 @@
 # Agent notes
 
-Checks run locally with Bellows. There are no hosted workflows.
+Checks run locally with Bellows, the maintainers' local check runner. There are no hosted workflows.
 
-Run this before committing or opening a pull request:
+Bellows checks committed changes only. Commit first, then run this before pushing or opening a pull request:
 
 ```bash
 git fetch origin
