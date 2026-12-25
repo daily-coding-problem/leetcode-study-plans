@@ -1,11 +1,11 @@
 <h1>
-  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> LeetCode Study Plan Solutions
+  <img src="brand/logo.svg" width="44" height="44" align="absmiddle" alt=""> Study Plans
 </h1>
 
 <p>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="brand/banner.png">
-    <img src="brand/banner.gif" width="800" alt="LeetCode Study Plan Solutions: Binary Search in Python, each solution with its own test, in six sections from Standard Search to Math.">
+    <img src="brand/banner.gif" width="800" alt="Study Plans: Binary Search in Python, each solution with its own test, in six sections from Standard Search to Math.">
   </picture>
 </p>
 
