@@ -1,0 +1,10 @@
+{
+  "name": "leetcode-study-plans-banner",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.3.0"
+  }
+}
