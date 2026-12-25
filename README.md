@@ -1,4 +1,4 @@
-# LeetCode Study Plan Solutions [![Python Unit Tests](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/python-unittests.yml/badge.svg)](https://github.com/daily-coding-problem/neetcode-150/actions/workflows/python-unittests.yml) [![Format Check](https://github.com/daily-coding-problem/leetcode-study-plans/actions/workflows/format-check.yml/badge.svg)](https://github.com/daily-coding-problem/leetcode-study-plans/actions/workflows/format-check.yml)
+# LeetCode Study Plan Solutions
 [![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0/)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -17,7 +17,7 @@ The repository is organized based on the study plans from LeetCode.
 
 - Python 3.9 or above should be installed.
 - Some problems may require [LeetCode Premium](https://leetcode.com/subscribe).
-- [Black](https://black.readthedocs.io/en/stable/) formatter should be installed to ensure consistent code formatting.
+- Only for the Bellows check in the Test section: [Flox](https://flox.dev) and Bellows, the maintainers' local check runner. That check fetches [Black](https://black.readthedocs.io/en/stable/) 25.11.0 itself.
 
 ## Test
 
@@ -41,6 +41,20 @@ python -m unittest discover -s . -p "*.py"
 
 - `-s`: Specifies the start directory for discovery (`.` means the current directory)
 - `-p`: Specifies the pattern of Python files to search for tests (in this case `*.py` meaning all `.py` files)
+
+The maintainers also run the format check and the unit tests with Bellows, their local check runner. Bellows checks committed changes only, so commit first. Refresh `origin/master`, then run:
+
+```bash
+git fetch origin
+bellows verify --repository daily-coding-problem/leetcode-study-plans --base origin/master --profile local
+```
+
+The command runs the two checks in `.bellows.yml` inside the Flox environment in `.flox/`:
+
+- Format: Black 25.11.0 in check mode over the whole repository.
+- Unit tests: `python -m unittest discover` on Python 3.9, managed by uv.
+
+The hosted GitHub format check ran by itself on every push and pull request, on Ubuntu. The unit test workflow ran only for a branch named `main`, which this repository does not have, so it never ran here. Bellows runs only when someone runs it on their own computer, and it posts no status on pull requests.
 
 ## _Why Python for Coding Interviews?_
 
