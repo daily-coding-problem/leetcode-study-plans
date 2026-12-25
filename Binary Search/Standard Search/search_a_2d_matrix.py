@@ -33,8 +33,8 @@ def search_matrix(matrix: List[List[int]], target: int) -> bool:
     while left <= right:
         mid = (left + right) // 2
 
-        row = mid // rows
-        col = mid // cols
+        row = mid // cols
+        col = mid % cols
 
         if matrix[row][col] == target:
             return True
@@ -55,3 +55,17 @@ class Test(unittest.TestCase):
         self.assertFalse(
             search_matrix([[1, 2, 4, 8], [10, 11, 12, 13], [14, 20, 30, 40]], 15)
         )
+
+    # The example matrix from the problem page linked at the top of this file.
+    def test_example_matrix(self):
+        matrix = [[1, 3, 5, 7], [10, 11, 16, 20], [23, 30, 34, 60]]
+
+        self.assertTrue(search_matrix(matrix, 3))
+        self.assertTrue(search_matrix(matrix, 60))
+        self.assertFalse(search_matrix(matrix, 13))
+        self.assertFalse(search_matrix(matrix, 61))
+
+    # The problem allows any row and column count from 1 to 100.
+    def test_more_rows_than_columns(self):
+        self.assertTrue(search_matrix([[1], [3]], 3))
+        self.assertFalse(search_matrix([[1], [3]], 2))
