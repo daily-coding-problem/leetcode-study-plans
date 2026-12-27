@@ -10,4 +10,4 @@ npm ci
 npm run build
 ```
 
-The logo is `../logo.svg`. `assets/` holds the organization's avatar and the Geist fonts, licensed under `assets/OFL.txt`.
+The logo is `../logo.svg`. `assets/` holds the organization's avatar and the Geist Mono and Libre Franklin fonts, licensed under `assets/OFL.txt` and `assets/LibreFranklin-OFL.txt`.
